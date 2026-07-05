@@ -27,9 +27,6 @@
 - Google - Fundamentos do gerenciamento de projetos (https://www.coursera.org/verify/WU3KDRDGD5QQ)
 - Google - Fundamentos: dados, dados, em todos os lugare (https://www.coursera.org/verify/LCUNGT2H9JCA)
 
-<p align="center">
-  <img src="https://api.boot.dev/v1/users/public/768e3427-cd33-4019-9c2c-74b47a37ad1a/thumbnail" >
-</p>
 
 
 ## Minhas Contribuições
