@@ -27,6 +27,11 @@
 - Google - Fundamentos do gerenciamento de projetos (https://www.coursera.org/verify/WU3KDRDGD5QQ)
 - Google - Fundamentos: dados, dados, em todos os lugare (https://www.coursera.org/verify/LCUNGT2H9JCA)
 
+<p align="center">
+  <img src="https://api.boot.dev/v1/users/public/768e3427-cd33-4019-9c2c-74b47a37ad1a/thumbnail" >
+</p>
+
+
 ## Minhas Contribuições
 [![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Felipetrevizam&repo=CPF-Em-Python&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)](https://github.com/Felipetrevizam/CPF-Em-Python)
 [![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Felipetrevizam&repo=Forca-Em-Python&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)](https://github.com/Felipetrevizam/Forca-Em-Python)
