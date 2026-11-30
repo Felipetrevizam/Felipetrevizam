@@ -19,6 +19,7 @@ Pesquisador e desenvolvedor de software, com foco em Engenharia de Manufatura e 
 
 ## Projetos públicos
 
+- [analise-reunioes-ia](https://github.com/Felipetrevizam/analise-reunioes-ia): pipeline em Python que transcreve áudios de reuniões com Whisper, analisa com Gemini e gera gráficos e uma apresentação em PowerPoint, com aplicativo desktop. O exemplo usa dados fictícios.
 - [portifolio-dnc](https://github.com/Felipetrevizam/portifolio-dnc): site de portfólio em TypeScript com Vite, com seções de experiência, habilidades e projetos. [Versão online](https://portifolio-dnc-three.vercel.app/).
 - [Asteroids](https://github.com/Felipetrevizam/Asteroids): jogo em Python inspirado no clássico de arcade.
 - [Forca-Em-Python](https://github.com/Felipetrevizam/Forca-Em-Python): jogo da forca em que um usuário escreve a palavra e outro tenta adivinhar.
