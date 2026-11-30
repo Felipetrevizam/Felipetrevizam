@@ -13,25 +13,46 @@
 ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 
+## Sobre
 
+Pesquisador e desenvolvedor de software, com foco em Engenharia de Manufatura e Ciência de Dados. Esta página reúne o que posso mostrar publicamente. Boa parte do que construí está em repositórios privados e aparece aqui só descrita.
 
-**Graduação**
-- Tecnológico em Análise e Desenvolvimento de Sistemas - Cruzeiro do Sul (2019-2021)
-- Bacharelado em Ciência e Tecnologia - UNIFESP (2023-2025)
-- Engenharia da Computação - UNIVESP (2026-2031)
-- Mestrado em Engenharia Mecânica - ITA (2024-2026)
+## Projetos públicos
 
-**Certificados**
-- Yale - Introduction to Medical Software (https://coursera.org/verify/687PNAHSTUF4)
-- Mircrosoft - Fundamentos para Análise de Dados (https://www.coursera.org/verify/WU3KDRDGD5QQ)
-- Google - Fundamentos do gerenciamento de projetos (https://www.coursera.org/verify/WU3KDRDGD5QQ)
-- Google - Fundamentos: dados, dados, em todos os lugare (https://www.coursera.org/verify/LCUNGT2H9JCA)
+- [portifolio-dnc](https://github.com/Felipetrevizam/portifolio-dnc): site de portfólio em TypeScript com Vite, com seções de experiência, habilidades e projetos. [Versão online](https://portifolio-dnc-three.vercel.app/).
+- [Asteroids](https://github.com/Felipetrevizam/Asteroids): jogo em Python inspirado no clássico de arcade.
+- [Forca-Em-Python](https://github.com/Felipetrevizam/Forca-Em-Python): jogo da forca em que um usuário escreve a palavra e outro tenta adivinhar.
+- [CPF-Em-Python](https://github.com/Felipetrevizam/CPF-Em-Python): gerador e verificador de CPF.
+- [Lista-De-Compras](https://github.com/Felipetrevizam/Lista-De-Compras): lógica de uma lista de compras em Python.
+- [Prova-Alternativas](https://github.com/Felipetrevizam/Prova-Alternativas): prova de múltipla escolha feita com dicionários em Python.
+- [EstruturaDeDados](https://github.com/Felipetrevizam/EstruturaDeDados) e [LogicaProgramacao](https://github.com/Felipetrevizam/LogicaProgramacao): trabalhos das disciplinas da UNIFESP, em C.
+- [My-Mind](https://github.com/Felipetrevizam/My-Mind): minhas notas de cursos e ferramentas, como Git e Machine Learning.
 
+## Projetos privados
 
+Estes repositórios não são públicos, então não há link. Em comum, quase todos são aplicações web em TypeScript.
 
-## Minhas Contribuições
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Felipetrevizam&repo=CPF-Em-Python&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)](https://github.com/Felipetrevizam/CPF-Em-Python)
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Felipetrevizam&repo=Forca-Em-Python&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)](https://github.com/Felipetrevizam/Forca-Em-Python)
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Felipetrevizam&repo=Lista-De-Compras&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)](https://github.com/Felipetrevizam/Lista-De-Compras)
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Felipetrevizam&repo=Prova-Alternativas&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)](https://github.com/Felipetrevizam/Prova-Alternativas)
+- Sistemas de gestão de inventário para laboratório.
+- Dashboards de dados e de vendas.
+- Outros aplicativos e protótipos em desenvolvimento.
 
+Se quiser conversar sobre algum deles, me chame pelo LinkedIn.
+
+## Formação
+
+- Engenharia de Computação, UNIVESP (conclusão prevista em 2028)
+- Pós-graduação em Data Science e Analytics, UNESC Digital (iniciada em nov/2026, em andamento)
+- Mestrado em Engenharia Mecânica, ITA (2024 a 2026)
+- Bacharelado em Ciência e Tecnologia, UNIFESP (2023 a 2025)
+- Tecnólogo em Análise e Desenvolvimento de Sistemas, Cruzeiro do Sul (2019 a 2021)
+
+## Experiência
+
+- Fundep, programa ROTA 2030 (Mover), projeto Demonstradores 2.0 (abr/2025 a nov/2026)
+
+## Certificados
+
+- Yale: Introduction to Medical Software ([verificar](https://coursera.org/verify/687PNAHSTUF4))
+- Microsoft: Fundamentos para Análise de Dados ([verificar](https://www.coursera.org/verify/WU3KDRDGD5QQ))
+- Google: Fundamentos do gerenciamento de projetos
+- Google: Fundamentos, dados, dados em todos os lugares ([verificar](https://www.coursera.org/verify/LCUNGT2H9JCA))
